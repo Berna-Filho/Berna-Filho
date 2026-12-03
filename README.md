@@ -43,5 +43,5 @@ I am a Computer Science student at CESAR School in Recife, Brazil. I am learning
 
 ## 📲 Get in touch:
 
-- 💼 LinkedIn: [SEU_LINKEDIN](https://www.linkedin.com/in/bernardo-valen%C3%A7a-798ab8453/)
+- 💼 LinkedIn: [Linkedin](https://www.linkedin.com/in/bernardo-valen%C3%A7a-798ab8453/)
 - 💌 Email: bernardovtfilho@gmail.com
