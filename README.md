@@ -37,7 +37,7 @@ I am a Computer Science student at CESAR School in Recife, Brazil. I am learning
 
 ## 💼 My portfolio website:
 
-**[Acessar Portfólio](https://SEU-USUARIO.github.io/portfolio/)**
+**[Acessar Portfólio](https://Berna-Filho.github.io/Berna-Filho/)**
 
 ---
 
