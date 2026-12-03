@@ -1,44 +1,42 @@
-<!-- Copie e cole o cabeçalho / banner do perfil de referência aqui, caso ele utilize imagem ou título customizado -->
-# Olá! Eu sou Bernardo Valença 👋
+# Hi, I'm Bernardo 👋
 
-<!-- Substitua pelo texto de apresentação pessoal igual ao do perfil de referência -->
-[Sou estudante de Ciências da Computação na CESAR School com interesse em desenvolvimento de software, banco de dados, automação e sistemas embarcados.]
+I am a Computer Science student at CESAR School with an interest in software development, databases, automation, and embedded systems.
+---
+
+## 📈 Currently working on:
+
+- **Visual Accessibility Project (Tactile Map & Audio Description):** a project that aims to promote inclusion and autonomy for people with visual impairments through a tactile map combined with audio description.
+
+- **Sentinela Log:** a CRUD system for registering students, teachers, and administrators, featuring a robust security system.
+
+  [Sentinela Log](https://github.com/Joaoviniciusms/Sentinela-Log)
 
 ---
 
-### 🚀 Projetos em Destaque
+## 👩🏽‍💻 Currently learning:
 
-#### 🗺️ Projeto de Acessibilidade Visual (Mapa Tátil & Audiodescrição)
-Projeto voltado à inclusão e autonomia de pessoas com deficiência visual, integrando **mapa tátil** e **audiodescrição** para orientação e acesso à informação espacial.
-- **Status:** Em desenvolvimento
-- **Foco:** Acessibilidade visual, experiência tátil e recursos de áudio
+- Continuously improving my skills in Python, JavaScript, and C in embedded systems, while also seeking knowledge in specific areas such as Cybersecurity and Data Engineering.
 
-#### 🛡️ Sentinela Log
-Atuação no desenvolvimento do **Sentinela Log**, sistema voltado ao monitoramento e análise de registros/logs.
-- **Repositório / Referência:** [Sentinela Log](https://github.com/Joaoviniciusms) *(substitua pelo link direto do repositório do Sentinela Log, se houver um específico)*
+  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+## 🎯 Areas of interest:
 
-<!-- Cole aqui os badges (shields.io) ou ícones exatos que aparecem no perfil Joaoviniciusms -->
-[Dado não informado — cole aqui a lista ou os badges de linguagens e ferramentas do perfil de referência]
-
----
-
-### 📊 Estatísticas do GitHub
-
-<!-- Caso o perfil Joaoviniciusms utilize os cards do github-readme-stats, troque SEU_USUARIO pelo seu username do GitHub -->
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=7&theme=dark"/>
-</p>
+- 🔐 Cybersecurity
+- 📊 Data Engineering and Big Data
+- ♿ Accessibility and assistive technology
+- 🖥️ Software development and secure systems
 
 ---
 
-### 📫 Como me encontrar
+## 💼 My portfolio website:
 
-<!-- Cole aqui os mesmos links/badges de contato do perfil de referência (LinkedIn, E-mail, etc.) com os seus dados -->
-- **GitHub:** [github.com/SEU_USUARIO](https://github.com/SEU_USUARIO)
-- **LinkedIn:** [Dado não informado]
-- **E-mail:** [Dado não informado]
+**[Acessar Portfólio](http://localhost:5500/portfolio-bernardo/)**
+
+---
+
+## 📲 Get in touch:
+
+- 💼 LinkedIn: [SEU_LINKEDIN](https://www.linkedin.com/in/bernardo-valen%C3%A7a-798ab8453/)
+- 💌 Email: bernardovtfilho@gmail.com
