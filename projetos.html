@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos | Bernardo Valença</title>
+  <meta name="description" content="Projetos acadêmicos e experimentos de Bernardo Valença.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23060913%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2252%22 font-family=%22monospace%22 font-weight=%22700%22 fill=%22%2338bdf8%22 text-anchor=%22middle%22%3EB.%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Bernardo<span>.dev</span></a>
+      <nav aria-label="Navegação Principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html" class="active">Projetos</a></li>
+          <li><a href="estudos.html">Estudos &amp; Inspirações</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-outline" aria-label="Alternar tema claro ou escuro">Modo Claro</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <h1>Projetos &amp; Artefatos</h1>
+      <p>Trabalhos acadêmicos e experimentos práticos desenvolvidos durante minha graduação na CESAR School.</p>
+      <div class="filter-bar" role="group" aria-label="Filtrar projetos por categoria">
+        <button class="filter-btn active" data-filter="todos" type="button">Todos</button>
+        <button class="filter-btn" data-filter="academico" type="button">Projeto 1 (Acadêmico)</button>
+        <button class="filter-btn" data-filter="software" type="button">Software &amp; Jogos</button>
+      </div>
+    </section>
+
+    <section class="projects-grid" aria-label="Lista de Projetos">
+      <article class="card project-card" data-category="academico">
+        <span class="tag">Artefato de Projeto 1</span>
+        <h2>Sensimap — Mapa Tátil Acessível</h2>
+        <p>
+          Solução desenvolvida na disciplina de Projetos 1 voltada à acessibilidade de pessoas com deficiência visual em pontos turísticos fechados. O artefato combina um mapa físico tátil com recursos de audiodescrição guiada do ambiente.
+        </p>
+        <ul class="custom-list">
+          <li><strong>Problema abordado:</strong> Autonomia e orientação espacial de visitantes com deficiência visual em espaços culturais e turísticos internos.</li>
+          <li><strong>Tecnologias &amp; Ferramentas:</strong> Prototipação tátil, integração de áudio e controle de versão via GitHub.</li>
+        </ul>
+      </article>
+
+      <article class="card project-card" data-category="software">
+        <span class="tag">Desenvolvimento de Software</span>
+        <h2>SentinelaLog — Monitor de Acessos</h2>
+        <p>
+          Sistema em Python, desenvolvido em equipe, que monitora os acessos a laboratórios de informática escolares, classifica cada acesso como normal, suspeito ou crítico e explica o motivo de cada alerta.
+        </p>
+        <ul class="custom-list">
+          <li><strong>Funcionalidades:</strong> Análise de risco por pontuação, bloqueio automático após falhas, níveis de permissão, senhas com hash e sal, e log de auditoria com selo de integridade.</li>
+          <li><strong>Tecnologias:</strong> Python (bibliotecas padrão), arquivos CSV e versionamento em equipe com Git e GitHub.</li>
+        </ul>
+        <a href="https://github.com/felipenun-codes/sentinelalog" target="_blank" rel="noopener noreferrer" class="btn-primary">Ver Repositório no GitHub</a>
+      </article>
+
+      <article class="card project-card" data-category="software">
+        <span class="tag">Game Design</span>
+        <h2>Edge of Adventure (2026)</h2>
+        <p>
+          Jogo digital interativo desenvolvido e publicado na plataforma Itch.io, explorando mecânicas de progressão, narrativa e lógica de estados.
+        </p>
+        <ul class="custom-list">
+          <li><strong>Foco técnico:</strong> Design de níveis, experiência do jogador e publicação web.</li>
+        </ul>
+        <a href="https://bernardo-filho.itch.io/edge-of-adventure-2026" target="_blank" rel="noopener noreferrer" class="btn-primary">Jogar no Itch.io</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="ano-atual">2026</span> Bernardo Valença Teixeira da Silva Filho. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

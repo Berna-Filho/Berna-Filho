@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bernardo Valença | Portfólio</title>
+  <meta name="description" content="Portfólio de Bernardo Valença, estudante de Ciências da Computação na CESAR School.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23060913%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2252%22 font-family=%22monospace%22 font-weight=%22700%22 fill=%22%2338bdf8%22 text-anchor=%22middle%22%3EB.%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Bernardo<span>.dev</span></a>
+      <nav aria-label="Navegação Principal">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="estudos.html">Estudos &amp; Inspirações</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-outline" aria-label="Alternar tema claro ou escuro">Modo Claro</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="badge">Ciências da Computação • CESAR School</p>
+        <h1>Bernardo Valença Teixeira da Silva Filho</h1>
+        <p class="subtitle">
+          Estudante do 1º período de Ciências da Computação na CESAR School, em Recife - PE, com inglês fluente e foco em desenvolvimento de software e tecnologia aplicada ao mercado financeiro.
+        </p>
+        <div class="hero-actions">
+          <a href="projetos.html" class="btn-primary">Ver Meus Projetos</a>
+          <a href="#contato" class="btn-secondary">Entrar em Contato</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-two-cols" aria-labelledby="sobre-titulo">
+      <article class="card">
+        <h2 id="sobre-titulo">Sobre Mim &amp; Experiência</h2>
+        <p>
+          Busco oportunidades de estágio para aplicar meus conhecimentos técnicos, evoluir na engenharia de software e aprofundar minha atuação na interseção entre tecnologia e mercado financeiro.
+        </p>
+        <div class="experience-item">
+          <h3>Assistente de TI (Experiência Prática)</h3>
+          <p class="meta">GI Indústrias de Produtos Plásticos Ltda • Ago/2026 – Nov/2026</p>
+          <p>Atuação em suporte técnico de TI, apoio ao desenvolvimento e manutenção de ferramentas e aplicações internas voltadas à otimização de processos corporativos.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Interesses Profissionais</h2>
+        <ul class="custom-list">
+          <li><strong>Desenvolvimento de Software:</strong> Criação de aplicações práticas com Python, HTML, CSS e JavaScript.</li>
+          <li><strong>Mercado Financeiro &amp; FinTech:</strong> Automação de análises, sistemas de gestão e soluções tecnológicas voltadas a negócios.</li>
+          <li><strong>Inovação &amp; Acessibilidade:</strong> Desenvolvimento de soluções com impacto real, unindo hardware, software e design centrado no usuário.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card" aria-labelledby="habilidades-titulo">
+      <h2 id="habilidades-titulo">Competências &amp; Formação</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Linguagens &amp; Web</h3>
+          <p>Python, HTML5, CSS3, JavaScript</p>
+        </div>
+        <div class="skill-box">
+          <h3>Ferramentas</h3>
+          <p>Git, GitHub, VS Code</p>
+        </div>
+        <div class="skill-box">
+          <h3>Formação</h3>
+          <p>Bacharelado em Ciências da Computação — CESAR School (Previsão: Junho/2030)</p>
+        </div>
+        <div class="skill-box">
+          <h3>Idiomas</h3>
+          <p>Português (Nativo) e Inglês (Fluente / Avançado)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="card contact-section" aria-labelledby="contato-titulo">
+      <h2 id="contato-titulo">Contato</h2>
+      <p>Recife - PE • <a href="mailto:bernardovtfilho@gmail.com">bernardovtfilho@gmail.com</a> • (81) 99101-5984</p>
+      <div class="contact-links">
+        <button id="copy-email-btn" class="btn-primary" type="button">Copiar E-mail</button>
+        <span id="copy-feedback" class="feedback-msg" aria-live="polite"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="ano-atual">2026</span> Bernardo Valença Teixeira da Silva Filho. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
